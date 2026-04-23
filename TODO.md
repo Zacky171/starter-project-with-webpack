@@ -1,0 +1,1 @@
+# Git Setup and Push Plan\n\n1. [ ] Initialize Git repo: `git init`\n2. [ ] Add remote origin\n3. [ ] git add .\n4. [ ] git commit\n5. [ ] git branch -M main\n6. [ ] git push -u origin main\n7. [ ] Verify and complete
