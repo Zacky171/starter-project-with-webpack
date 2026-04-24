@@ -1,2 +1,0 @@
-https://Zacky171.github.io/starter-project-with-webpack/
-Deployed via gh-pages branch (project dist/, webpack app)
